@@ -1,86 +1,45 @@
-<!--
-  Mobile-first profile surface:
-  - one wide banner so Start here stays near first scroll
-  - no multi-column galleries, no autoplay video
-  Banner: assets/pin-banner.jpg (= variations/05-flat-split)
-  Alts: assets/alt-01-geometric.jpg, assets/alt-07-washi-ink.jpg
-  Claims (fact-checked with owner 2026-07-18 / 2026-07-19):
-  - Onedrop: built attendance/ops systems — NOT the public school website (onedrop2025.com)
-  - Kodomo Shinro pair: commissioned by Onedrop — site + diagnostic (2 products)
-  - Dev loop (Codex-reviewed 2026-07-19, VERDICT request-changes applied):
-    Frame → Define Issue/docs/acceptance → Implement (Claude Code) → Verify → Codex review → Human judgment → PR → Human merge gate (ChatGPT assists; I merge/revise)
-  - Evidence: onedrop/WORKFLOW.md; 260719_how_i_ship_codex_review.md
-  - Knowledge + Claude Code axis (Codex-reviewed 2026-07-19, request-changes applied): see 260719_profile_axis_codex_review.md
--->
-<p align="center">
-  <img src="assets/pin-banner.jpg" alt="From education into software" width="100%" />
-</p>
-
-<h1 align="center">Tatsunori Tojo</h1>
+<a href="https://www.tatsunoritojo.com/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/classroom-still.webp">
+    <img src="assets/classroom.webp" width="100%" alt="東城 立憲（Tatsunori Tojo）｜ソフトウェアエンジニアのポートフォリオ。開いた本の上に紙の校舎があり、その前を小さなバスが走る">
+  </picture>
+</a>
 
 <p align="center">
-  <strong>From education into software.</strong><br />
-  I build tools for learning and everyday work — mostly on the web.
+  <a href="https://www.tatsunoritojo.com/">ポートフォリオ</a> &ensp;
+  <a href="https://www.tatsunoritojo.com/blog">ブログ</a> &ensp;
+  <a href="https://www.tatsunoritojo.com/services">仕事の相談</a>
 </p>
 
-### Start here
+フリースクールで働いていた頃、出席簿の時刻を月報に書き写していました。<br>
+その経験から、生徒がカードをかざすと保護者に連絡が届き、同じ記録から月報も作れる仕組みを開発しました。
 
-- [Portfolio](https://tatsunoritojo.com) — selected work and writing
-- [Use this workflow — Reliable Ship](https://github.com/tatsunoritojo/claude-code-project-starter) — frame, verify, challenge, and keep the final merge decision human
-- [MacKairu](https://github.com/tatsunoritojo/MacKairu) — a resident mascot AI for macOS
-- [Onedrop attendance & ops](https://tatsunoritojo.com/works/education-ops) — school operations systems (attendance and related tooling; not the public school website)
-- [こどもの進路案内所](https://kodomo-shinro.jp) · [通信制高校診断](https://shindan.kodomo-shinro.jp/) — two sites built for Onedrop (parent guide + diagnostic)
-- [あいプリントLab](https://hirodai-3d-aiprint.com/) — Hiroshima University 3D-printer circle site (redesign; accessibility-first)
-- [シフリー](https://tatsunoritojo.com/works/shifree) — shift-scheduling SaaS for small teams (希望→確定→Google Calendar; code private)
+### uni
 
-### How I ship
+[学習塾の出席管理](https://www.tatsunoritojo.com/works/education-ops)をもとに、ほかの教室でも使えるように設計しました。生徒は入室時に、今日の気分に近い天気を選びます。「雨」が続いたら、先生が「最近どう？」と声をかけるきっかけになります。
 
-Not a one-shot magic button. One change at a time.
+[uni の紹介](https://www.tatsunoritojo.com/about#uni)　[塾の入室体験](https://www.tatsunoritojo.com/about?from=education-ops&try=1#attendance)　[職員画面](https://www.tatsunoritojo.com/about?from=education-ops&try=1#desk)
 
-<p align="center">
-  <img src="assets/diagrams/how-i-ship-v5.png" alt="How I ship: starts from my idea, frame with repo-connected ChatGPT, define Issue and acceptance, implement on a branch with Claude Code, Codex adversarial review, human judgment (revise or ready), open PR, human merge gate, then production. Loop revise returns to implement; merge-gate revise returns to the Issue. Tools propose and critique; I decide what ships." width="100%" />
-</p>
+### シフリー
 
-<p align="center"><sub>
-Hand-drawn on purpose. Issue-scoped. I merge (ChatGPT can argue).<br/>
-Tools propose and critique. I decide what ships.<br/>
-<a href="https://github.com/tatsunoritojo/claude-code-project-starter"><strong>Use this workflow →</strong></a>
-·
-<a href="docs/how-i-ship.md">Read the full process →</a>
-·
-<a href="docs/ja/how-i-ship.md">日本語</a>
-</sub></p>
+講義が18時に終わり、職場まで30分なら、働けるのは18時半から。予定と移動時間から勤務候補を計算し、確定したシフトだけを Google カレンダーに反映します。
 
+[公式サイト](https://shifree.com/lp)　[勤務表のデモ](https://www.tatsunoritojo.com/about?from=shifree&try=1#shifts)　[設計の工夫](https://www.tatsunoritojo.com/works/shifree)
 
-### How knowledge compounds
+### こどもの進路案内所
 
-Useful observations become evidence-backed claims before they guide implementation.
+通信制高校を選ぶ親子のための診断です。通いやすさや学費など、二人が大切にすることを一つのグラフで見比べ、学校見学で聞きたいことを一緒に考えられます。
 
-<p align="center">
-  <img src="assets/diagrams/how-knowledge-v2.png" alt="How knowledge compounds: observe evidence, normalize a claim in Obsidian, record decision context in repo docs or ADRs when product is affected, define scope via GitHub Issue, implement on a branch, verify behavior, evaluate outcome; learn returns to the next claim in the vault" width="100%" />
-</p>
+[公式サイト](https://kodomo-shinro.jp/)　[親子の回答例](https://www.tatsunoritojo.com/works/kodomo-shinro)　[見学の質問](https://www.tatsunoritojo.com/about?from=kodomo-shinro&try=1#school-choice)
 
-<p align="center"><sub>Useful observations become evidence-backed claims; outcomes decide what survives. Decisions move into repository docs when they affect a product. Chat is draft, not source of truth.<br/>
-<a href="docs/how-knowledge.md">Read the full process →</a>
-·
-<a href="docs/ja/how-knowledge.md">日本語</a>
-</sub></p>
+### MacKairu
 
-### How Claude Code works here
+「画面の一部だけ撮るには？」と、デスクトップの隅を泳ぐイルカに聞けます。作業中の画面を添えて AI に質問できる Mac アプリを、SwiftUI と AppKit で作りました。
 
-Claude Code is the implementer in the repository — not the product owner.
+[イルカとの会話](https://www.tatsunoritojo.com/works/mackairu)　[ソースコード](https://github.com/tatsunoritojo/MacKairu)
 
-<p align="center">
-  <img src="assets/diagrams/how-claude-v4.png" alt="How Claude Code works here: reads Issue and docs, does scoped branch changes with tests and build, does not own product scope or merge; after implement, Codex review, human judgment, Claude opens PR, then human merge gate" width="100%" />
-</p>
+### ほかの制作物
 
-<p align="center"><sub>Claude Code implements scoped changes; I own product decisions, review judgment, and merge.<br/>
-<a href="docs/how-claude.md">Read the full process →</a>
-·
-<a href="docs/ja/how-claude.md">日本語</a>
-</sub></p>
-
-
-<p align="center">
-  <sub>Public experiments live in the pin below · more at <a href="https://github.com/tatsunoritojo/pin-only">pin-only</a></sub>
-</p>
+- [あいプリントLab](https://hirodai-3d-aiprint.com/)　3Dプリント教材を教科や対象から探せるように[公式サイトを改修](https://www.tatsunoritojo.com/works/hirodai-3d)しました。
+- [Python ペアドリル](https://tatsunoritojo.github.io/python-pair-drill/)　スマホでコードを読んで実行結果を予想する練習アプリです。[ソースコード](https://github.com/tatsunoritojo/python-pair-drill)
+- [Reliable Ship](https://github.com/tatsunoritojo/claude-code-project-starter)　Claude Code による実装と別のエージェントによるレビューを分ける開発テンプレートです。
